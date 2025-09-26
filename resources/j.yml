@@ -1,0 +1,12 @@
+resources:
+  jobs:
+    j1:
+      name: j1
+      tasks:
+        - task_key: "1"
+          notebook_task:
+            notebook_path: /Workspace/Users/valerio.pappalardo@databricks.com/visual-dabs/task1
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
